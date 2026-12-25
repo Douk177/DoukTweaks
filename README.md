@@ -1,6 +1,8 @@
 # DoukTweaks
 
-Changes Windows settings that are hard to find: power plan, game settings, visual effects, ads, tracking, startup programs, DNS. For 64-bit Windows 10 and 11.
+![DoukTweaks logo](logo.png)
+
+Changes Windows settings that are hard to find: power plan, game settings, visual effects, ads, tracking, taskbar, File Explorer, startup programs, DNS. For 64-bit Windows 10 and 11.
 
 ![DoukTweaks, Performance page](screenshot.png)
 
@@ -11,6 +13,19 @@ Changes Windows settings that are hard to find: power plan, game settings, visua
 | `DoukTweaks-setup.exe` | Most people. Installs, and uninstalls from Windows Settings. |
 | `DoukTweaks-portable.exe` | Running it without installing. |
 | `DoukTweaks-small.zip` | A small download, if you already have the .NET 10 Desktop Runtime. |
+
+## Pro
+
+All tweaks, Laptop Mode, cleanup, startup, network and undo are free. A Pro key also unlocks:
+
+- **Profiles**: Gaming, Laptop, Balanced and Privacy with one click, and save your own
+- **Game Booster**: one click, or automatic when a game starts
+- **Live Monitor**: graphs and the busiest programs
+- **App Installer**: install and update popular programs together
+
+Pro is not for sale. Keys are only given away: [join the Discord](https://discord.gg/5nke7jFHm2) and watch the giveaways channel.
+
+Already have a key? Open Settings > DoukTweaks Pro in the app. The key is checked on your PC and nothing is sent.
 
 ## What to know before you run it
 
