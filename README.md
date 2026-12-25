@@ -16,7 +16,7 @@ Changes Windows settings that are hard to find: power plan, game settings, visua
 
 ## Pro
 
-All tweaks, Laptop Mode, cleanup, startup, network and undo are free. A Pro key also unlocks:
+All tweaks, Laptop Mode, Sens Finder, cleanup, startup, network and undo are free. A Pro key also unlocks:
 
 - **Profiles**: Gaming, Laptop, Balanced and Privacy with one click, and save your own
 - **Game Booster**: one click, or automatic when a game starts
@@ -26,6 +26,10 @@ All tweaks, Laptop Mode, cleanup, startup, network and undo are free. A Pro key 
 Pro is not for sale. Keys are only given away: [join the Discord](https://discord.gg/5nke7jFHm2) and watch the giveaways channel.
 
 Already have a key? Open Settings > DoukTweaks Pro in the app. The key is checked on your PC and nothing is sent.
+
+## Sens Finder
+
+Finds your mouse sensitivity for Fortnite, CS2, VALORANT and Rainbow Six Siege. You hit targets for about 3 minutes while the mouse speed changes, and it learns from your shots which speed suits you. It does not touch the games, and it runs only on your PC.
 
 ## What to know before you run it
 
